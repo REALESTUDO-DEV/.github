@@ -1,0 +1,6 @@
+# Quem só lê o repositório escolhe um dos formulários; quem escreve continua a ver a issue em branco.
+blank_issues_enabled: false
+contact_links:
+  - name: Reportar uma vulnerabilidade
+    url: https://github.com/REALESTUDO-DEV/.github/blob/main/SECURITY.md
+    about: Os pormenores de uma vulnerabilidade não vão numa issue. Leia a política de segurança.

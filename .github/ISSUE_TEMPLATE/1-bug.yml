@@ -1,0 +1,52 @@
+name: Bug
+description: Defeito no código, com a causa conhecida. Se a causa ainda não se sabe, a issue nasce da triagem.
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A prioridade, o impacto, a urgência, o esforço e a origem preenchem-se na triagem.
+        **Não se escrevem dados pessoais nem segredos**: no GitHub vai só a descrição técnica e a referência do pedido.
+  - type: textarea
+    id: o-que-falha
+    attributes:
+      label: O que falha
+      description: O ecrã ou a função, e o que acontece.
+    validations:
+      required: true
+  - type: textarea
+    id: como-se-reproduz
+    attributes:
+      label: Como se reproduz
+      description: Os passos, sem dados reais.
+      placeholder: |
+        1. Abrir...
+        2. Carregar em...
+        3. Ver...
+    validations:
+      required: true
+  - type: textarea
+    id: o-que-se-esperava
+    attributes:
+      label: O que se esperava
+    validations:
+      required: true
+  - type: textarea
+    id: causa
+    attributes:
+      label: A causa
+      description: Onde está o defeito no código, e porquê.
+    validations:
+      required: true
+  - type: input
+    id: referencia
+    attributes:
+      label: Referência do pedido
+      description: Quando veio de um cliente, a referência do pedido no produto.
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Confirmação
+      options:
+        - label: Não escrevi dados pessoais, dados dos clientes nem segredos.
+          required: true
