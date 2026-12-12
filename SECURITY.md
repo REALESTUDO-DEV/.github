@@ -22,6 +22,10 @@ Ajuda-nos a tratar mais depressa:
 
 Os prazos contam em dias úteis, sem os feriados nacionais.
 
+## As versões suportadas
+
+Só a última versão de cada produto recebe correções de segurança, e a passagem para ela é gratuita durante o período de suporte.
+
 ## A divulgação coordenada
 
 1. Pedimos que não publique a vulnerabilidade antes da correção, até 90 dias depois do aviso. O prazo alarga-se por acordo, se a correção precisar de mais tempo.
