@@ -1,0 +1,35 @@
+name: Feature
+description: Função nova ou melhoria de um produto.
+type: Feature
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A prioridade, o esforço, as datas e a origem preenchem-se na triagem.
+        **Não se escrevem dados pessoais nem segredos.**
+  - type: textarea
+    id: o-que-se-pretende
+    attributes:
+      label: O que se pretende
+      description: O que o produto passa a fazer, dito por quem o usa.
+    validations:
+      required: true
+  - type: textarea
+    id: porque
+    attributes:
+      label: Porquê
+      description: Que trabalho fica mais simples, e para quem.
+    validations:
+      required: true
+  - type: input
+    id: referencia
+    attributes:
+      label: Referência do pedido
+      description: Quando veio de um cliente, a referência do pedido no produto.
+  - type: checkboxes
+    id: confirmacao
+    attributes:
+      label: Confirmação
+      options:
+        - label: Não escrevi dados pessoais, dados dos clientes nem segredos.
+          required: true
